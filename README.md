@@ -4,7 +4,7 @@ A lightweight classroom attendance app for teachers and students. Teachers can m
 
 ## Website
 
-The site is published with GitHub Pages at [Attendance Tracker](https://krutikabajaj26-dev.github.io/Attendance-Tracker/). GitHub Actions deploys updates pushed to `main`.
+GitHub Actions is configured to publish the site at [Attendance Tracker](https://krutikabajaj26-dev.github.io/Attendance-Tracker/). In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. After that, pushes to `main` deploy the site automatically.
 
 ## Run the app
 
