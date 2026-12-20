@@ -2,6 +2,10 @@
 
 A lightweight classroom attendance app for teachers and students. Teachers can mark attendance by subject and date, review class summaries, and export the summary as CSV. Students can view their attendance charts, recent records, and 75% eligibility status.
 
+## Website
+
+The site is published with GitHub Pages at [Attendance Tracker](https://krutikabajaj26-dev.github.io/Attendance-Tracker/). GitHub Actions deploys updates pushed to `main`.
+
 ## Run the app
 
 1. Download or clone this repository.
